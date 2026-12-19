@@ -1,1 +1,1 @@
-# Djangotrad-matool-widget
+# matool-widget
