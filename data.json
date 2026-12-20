@@ -1,25 +1,44 @@
 {
- "at": "2026-12-19T22:17:46Z",
- "need": [],
+ "at": "2026-12-20T20:27:31Z",
+ "need": [
+  {
+   "code": "I-36 (j) / I-55",
+   "title": "I-36 (j) / I-55",
+   "art": "Start",
+   "from": "",
+   "due": "",
+   "needs": "Mac",
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-20/prompt_i36j_buendel_e_2026-12-20.md"
+  },
+  {
+   "code": "I-63 Stufe 2b",
+   "title": "I-63 Stufe 2b",
+   "art": "Freigabe",
+   "from": "",
+   "due": "",
+   "needs": "",
+   "url": ""
+  }
+ ],
  "findings": [],
  "busyPct": 4.2,
  "busyHours": [
-  0.12,
   2.8,
   0.05,
   1.32,
   2.83,
   0.0,
+  0.0,
   0.0
  ],
  "busyDays": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "errors7": 0,
  "lastCode": "S-30",
@@ -212,7 +231,7 @@
   "S2 Vorsprung -10.02 Punkte (n = 74)"
  ],
  "counts": {
-  "need": 0,
+  "need": 2,
   "findings": 0,
   "status": 47,
   "funnel": 110,
