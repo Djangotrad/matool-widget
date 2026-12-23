@@ -1,84 +1,73 @@
 {
- "at": "2026-12-22T20:27:37Z",
+ "at": "2026-12-23T20:27:35Z",
  "need": [
   {
-   "code": "I-30",
-   "title": "I-30 Bau",
+   "code": "I-12",
+   "title": "I-12 Drei Dividenden",
    "art": "Start",
    "from": "",
-   "due": "2026-12-30T12:00:00+01:00",
+   "due": "2026-12-31T19:00:00+01:00",
    "needs": "Mac",
-   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-22/prompt_i30_bau_2026-12-22.md"
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-23/prompt_i12_dividenden_2026-12-23.md"
   },
   {
-   "code": "I-64",
-   "title": "I-64 Im",
-   "art": "Handgriff",
-   "from": "",
-   "due": "2026-12-23T17:45:00+01:00",
-   "needs": "",
-   "url": ""
+   "code": "I-17",
+   "title": "I-17 Orderbau bei",
+   "art": "Start",
+   "from": "2026-12-30T12:00:00+01:00",
+   "due": "2026-12-31T14:00:00+01:00",
+   "needs": "Mac",
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-22/prompt_i17_bruchteile_2026-12-22.md"
   }
  ],
  "findings": [
   {
    "who": "S",
    "n": 2,
-   "text": "Bericht ohne Kalenderabschluss: reports/s44_paket_lauf_2026-",
+   "text": "Bericht ohne Kalenderabschluss: reports/s7_verfallstag_besta",
    "more": 1
   },
   {
    "who": "I",
    "n": 1,
-   "text": "Bericht ohne Kalenderabschluss: reports/i30_festlegung_2026-",
+   "text": "Prod rc 1",
    "more": 0
   }
  ],
- "busyPct": 3.5,
+ "busyPct": 2.7,
  "busyHours": [
-  1.32,
   2.83,
   0.0,
   0.0,
   0.0,
   0.2,
-  1.47
+  1.47,
+  0.07
  ],
  "busyDays": [
-  "2026-12-16",
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "errors7": 0,
- "lastCode": "S-30",
- "lastAt": "2026-12-22T01:58:00+01:00",
+ "lastCode": "S-7",
+ "lastAt": "2026-12-23T21:01:00+01:00",
  "lastOk": true,
  "serverOk": true,
  "nextRun": "",
  "nextCode": "",
- "limitPct": 82,
- "limitAt": "2026-12-22T01:58:00+01:00",
- "limitTempo": 11.3,
- "limitReset": "2026-12-22T14:00:00+01:00",
+ "limitPct": 16,
+ "limitAt": "2026-12-23T21:01:00+01:00",
+ "limitTempo": null,
+ "limitReset": "2026-12-29T14:00:00+01:00",
  "limitSeries": [
-  11,
-  18,
-  32,
-  32,
-  34,
-  34,
-  36,
-  36,
-  37,
-  77,
-  81,
-  81,
-  82,
-  82
+  14,
+  15,
+  16
  ],
  "overage": false,
  "funnel": [
@@ -113,8 +102,8 @@
  ],
  "sieveWeek": 9,
  "sievePassed": 0,
- "prodOk": true,
- "sysText": "",
+ "prodOk": false,
+ "sysText": "Prod: B6, B7, B8, B11",
  "trackLead": -0.13,
  "trackT": null,
  "trackTCalc": -0.01,
@@ -251,7 +240,7 @@
  "counts": {
   "need": 2,
   "findings": 2,
-  "status": 53,
+  "status": 56,
   "funnel": 110,
   "band": 60
  }
