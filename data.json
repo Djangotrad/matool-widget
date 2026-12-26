@@ -1,6 +1,15 @@
 {
- "at": "2026-12-25T20:27:31Z",
+ "at": "2026-12-26T20:27:50Z",
  "need": [
+  {
+   "code": "I-17",
+   "title": "I-17 Abgleich RKLB",
+   "art": "Start",
+   "from": "",
+   "due": "",
+   "needs": "Mac, Gateway",
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-22/prompt_i17_irdm_2026-12-22.md"
+  },
   {
    "code": "I-12",
    "title": "I-12 Drei Dividenden",
@@ -31,21 +40,21 @@
  "busyPct": 1.0,
  "busyHours": [
   0.0,
-  0.0,
   0.2,
   1.47,
   0.07,
   0.0,
+  0.0,
   0.0
  ],
  "busyDays": [
-  "2026-12-19",
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "errors7": 0,
  "lastCode": "S-7",
@@ -96,8 +105,8 @@
  ],
  "sieveWeek": 2,
  "sievePassed": 0,
- "prodOk": true,
- "sysText": "",
+ "prodOk": false,
+ "sysText": "Prod: W2",
  "trackLead": 1.53,
  "trackT": null,
  "trackTCalc": 0.15,
@@ -232,7 +241,7 @@
   "S2 Vorsprung -10.74 Punkte (n = 79)"
  ],
  "counts": {
-  "need": 2,
+  "need": 3,
   "findings": 1,
   "status": 56,
   "funnel": 110,
