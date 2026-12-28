@@ -1,14 +1,23 @@
 {
- "at": "2026-12-27T20:27:26Z",
+ "at": "2026-12-28T20:27:32Z",
  "need": [
   {
-   "code": "I-17",
-   "title": "I-17 Abgleich RKLB",
+   "code": "S-18",
+   "title": "S-18 SIGNALE",
    "art": "Start",
    "from": "",
    "due": "",
-   "needs": "Mac, Gateway",
-   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-22/prompt_i17_irdm_2026-12-22.md"
+   "needs": "Mac",
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-28/prompt_s18_signale_nachtrag_2026-12-28b.md"
+  },
+  {
+   "code": "D-43",
+   "title": "D-43 Yahoo",
+   "art": "Start",
+   "from": "",
+   "due": "2026-12-30T11:00:00+01:00",
+   "needs": "Mac",
+   "url": "https://github.com/Djangotrad/matool-auftraege/blob/main/hand/2026-12-28/prompt_d43_2026-12-28.md"
   },
   {
    "code": "I-12",
@@ -31,30 +40,36 @@
  ],
  "findings": [
   {
-   "who": "I",
+   "who": "D",
    "n": 2,
+   "text": "Bericht ohne Kalenderabschluss: reports/d43_ketten_handelsta",
+   "more": 1
+  },
+  {
+   "who": "I",
+   "n": 3,
    "text": "Prod rc 1",
    "more": 1
   }
  ],
- "busyPct": 1.0,
+ "busyPct": 0.9,
  "busyHours": [
-  0.2,
   1.47,
   0.07,
+  0.0,
   0.0,
   0.0,
   0.0,
   0.0
  ],
  "busyDays": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "errors7": 0,
  "lastCode": "S-7",
@@ -106,7 +121,7 @@
  "sieveWeek": 2,
  "sievePassed": 0,
  "prodOk": false,
- "sysText": "Prod: W2",
+ "sysText": "Prod: B6, B8, B12, B9",
  "trackLead": 1.53,
  "trackT": null,
  "trackTCalc": 0.15,
@@ -241,8 +256,8 @@
   "S2 Vorsprung -10.74 Punkte (n = 79)"
  ],
  "counts": {
-  "need": 3,
-  "findings": 1,
+  "need": 4,
+  "findings": 2,
   "status": 56,
   "funnel": 110,
   "band": 60
